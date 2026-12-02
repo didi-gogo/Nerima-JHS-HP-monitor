@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": "2026-12-01T05:45:13Z",
+  "checkedAt": "2026-12-02T02:13:22Z",
   "schoolCount": 33,
   "successCount": 33,
   "errorCount": 0,
@@ -9,7 +9,7 @@
       "id": 1,
       "name": "練馬区立みらい青空学園",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=166",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "c33eb0c914d7bd30b6db2b3e77a95c4be3492738b4e37e6f1005f8064613f0c6",
       "lastChangedAt": "2026-12-01T05:45:13Z",
       "latest": {
@@ -35,13 +35,13 @@
       "id": 2,
       "name": "練馬区立豊玉中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=202",
-      "checkedAt": "2026-12-01T05:45:13Z",
-      "currentHash": "182f9ebf5fc29ab1c41e10d304e5692291c68b77bdb266a323c490cd7e6a696b",
-      "lastChangedAt": "2026-11-30T13:29:20Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
+      "currentHash": "a95eb2517092f2c8eac9a6cef3563e1a28c381ffa760475d32b0a5a937c0ed0a",
+      "lastChangedAt": "2026-12-02T02:13:22Z",
       "latest": {
-        "title": "11月30日(月)の献立",
-        "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=202&type=1&column_id=438649&category_id=6228",
-        "publishedAt": "Mon, 30 Nov 2026 14:15:38 +0900"
+        "title": "12月1日(火)の献立",
+        "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=202&type=1&column_id=438790&category_id=6228",
+        "publishedAt": "Tue, 01 Dec 2026 16:49:19 +0900"
       },
       "sources": {
         "legacyHomepage": "https://www.nerima-tky.ed.jp/toyotama-j/",
@@ -50,8 +50,8 @@
         "legacyHomepageLastModified": "Fri, 02 Dec 2022 12:33:44 GMT",
         "hashes": {
           "legacyHomepage": "208b27bbbd4a31ad62b36a2c49000a9acc26a700335f716b5f1b754ffc1e7deb",
-          "cms": "f8e2040aad543ee24578adb926762038928ea1706f245e887b504a77fc5d4c67",
-          "rss": "18dc79ba3cf4cdb75f0ee3bb382afe5a97d439269851aaa277e6a6fd2c72b95f"
+          "cms": "0d10dac5e4d5200c08b802714de4c46eacbc7e11a495f828f3ff69b4160d70fa",
+          "rss": "91319a1500825f023d9e4e2c6b4f903764a9690106cb020f640ceb7ef0040f85"
         }
       },
       "warning": null,
@@ -61,13 +61,13 @@
       "id": 3,
       "name": "練馬区立豊玉第二中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=203",
-      "checkedAt": "2026-12-01T05:45:13Z",
-      "currentHash": "f097a9c0f55dc923f0bde1878e453fbb60ee5116492025e39fa5e48fc7720fca",
-      "lastChangedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
+      "currentHash": "4669a8eee829bdd88264f61cc5c8aa8967288e2395773c78f139a7727feb4bfa",
+      "lastChangedAt": "2026-12-02T02:13:22Z",
       "latest": {
-        "title": "保健体育の授業　1年生",
-        "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=203&type=1&column_id=438804&category_id=6249",
-        "publishedAt": "Tue, 01 Dec 2026 13:35:13 +0900"
+        "title": "12/1(火)の給食",
+        "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=203&type=1&column_id=438843&category_id=6251",
+        "publishedAt": "Wed, 02 Dec 2026 08:37:41 +0900"
       },
       "sources": {
         "legacyHomepage": "https://www.nerima-tky.ed.jp/toyotama2-j/",
@@ -76,8 +76,8 @@
         "legacyHomepageLastModified": "Fri, 02 Dec 2022 12:33:44 GMT",
         "hashes": {
           "legacyHomepage": "7e644b571352ab0ab87f8ee6a10b2165c163d20c599018428bb01c6130005c7d",
-          "cms": "71310094e1cbdca23139fd75b4fc4f245e2171d6e742e880e3f86e07b1c4b5ed",
-          "rss": "00b44021bc5dab74ca2f9f30bfdbdfc4c8b56a653c8edfef7aacde0160c83389"
+          "cms": "adc79837ee562cc5e6ba9603307f3ad67f97064fe11ddc9957740d7f537fd299",
+          "rss": "29f6b3af94e33c79ee1b8928b7473797a807b38a43c622cdcbceed8ae20ae862"
         }
       },
       "warning": null,
@@ -87,7 +87,7 @@
       "id": 4,
       "name": "練馬区立中村中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=204",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "d61ac35425941f9a6eb08c4c81de3ba2740e243522b4a59c231eafd6d238f365",
       "lastChangedAt": "2026-12-01T05:45:13Z",
       "latest": {
@@ -113,7 +113,7 @@
       "id": 5,
       "name": "練馬区立開進第一中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=205",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "902dfe344fb49e622128f09eb8e4be4346d98764d65d9c3d67f64bf128776ca1",
       "lastChangedAt": "2026-12-01T05:45:13Z",
       "latest": {
@@ -139,13 +139,13 @@
       "id": 6,
       "name": "練馬区立開進第二中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=206",
-      "checkedAt": "2026-12-01T05:45:13Z",
-      "currentHash": "9e67f42feb3a2131c5278abf524f414d0f32dcee97c036235cba7725015d8050",
-      "lastChangedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
+      "currentHash": "64f7c384eaf79be5915dc726f6fd43474afd5ea13f2f3b48a14a586d2b56a787",
+      "lastChangedAt": "2026-12-02T02:13:22Z",
       "latest": {
-        "title": "11月30日（月）の給食",
-        "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=206&type=1&column_id=438675&category_id=6320",
-        "publishedAt": "Tue, 01 Dec 2026 07:13:40 +0900"
+        "title": "12月1日（火）の給食",
+        "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=206&type=1&column_id=438853&category_id=6320",
+        "publishedAt": "Wed, 02 Dec 2026 08:30:19 +0900"
       },
       "sources": {
         "legacyHomepage": "https://www.nerima-tky.ed.jp/kaishin2-j/",
@@ -154,8 +154,8 @@
         "legacyHomepageLastModified": "Fri, 02 Dec 2022 12:33:44 GMT",
         "hashes": {
           "legacyHomepage": "fee89c36c5480b81fba56b0aeeaec121dc24319504cebb816b91df9414c1bf66",
-          "cms": "e67e7624ae8f5b93baec0c0ca67e7342425f759901304651dae892b51a94929b",
-          "rss": "12fdad8cbb9276339ae199e46d4d6c298dc9508143f833cc790b4605f4c16923"
+          "cms": "9e2ab24f78f8c2b19972a47a13bd88a6ab6bcad70a0b9db1088b62d018e4ccf8",
+          "rss": "1d9abc41fd71cd29eef28d8610cf5e3914a2260ec1ac43efe48f390251c96075"
         }
       },
       "warning": null,
@@ -165,7 +165,7 @@
       "id": 7,
       "name": "練馬区立開進第三中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=207",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "ec64742e9a0b7f63505a9ccf6f45f781e3e590f4a97f83e71d3745b6145ac5cb",
       "lastChangedAt": "2026-11-27T12:08:49Z",
       "latest": {
@@ -191,9 +191,9 @@
       "id": 8,
       "name": "練馬区立開進第四中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=208",
-      "checkedAt": "2026-12-01T05:45:13Z",
-      "currentHash": "74f3bdbd32e60df64cb72e40c3d483b769afa5a8e743f93b8efe0f4e3eee0801",
-      "lastChangedAt": "2026-11-30T13:29:20Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
+      "currentHash": "c922b4b2c0369d86d84c84f1fdfb46aa8942d2db8bdbc5fbfaf72086f6db308a",
+      "lastChangedAt": "2026-12-02T02:13:22Z",
       "latest": {
         "title": "１月の行事予定",
         "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=208&type=1&column_id=438640&category_id=8311",
@@ -206,7 +206,7 @@
         "legacyHomepageLastModified": "Fri, 02 Dec 2022 12:33:44 GMT",
         "hashes": {
           "legacyHomepage": "214fcbff2807e5fa47392d12df2ddfa656974e55b48dd5d813721df291fe66df",
-          "cms": "1a01f0ec4c48944a48e24d1c9b2557cccd23089ea54022ad8cd27b4fc9c55cb3",
+          "cms": "d85cd6e691e010eb85990eded33a9868b37a6f6acfa389b543f5781da1129270",
           "rss": "4048b0b8e585a8e399f94584196d10fe42c89bd4841357232f6f74614e6f57e4"
         }
       },
@@ -217,7 +217,7 @@
       "id": 9,
       "name": "練馬区立北町中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=209",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "f088d08cfdcd4b03b6d5ce9a6358fd875cde28f9bc97dd035d558fe2ef46ee52",
       "lastChangedAt": "2026-12-01T05:45:13Z",
       "latest": {
@@ -243,9 +243,9 @@
       "id": 10,
       "name": "練馬区立練馬中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=210",
-      "checkedAt": "2026-12-01T05:45:13Z",
-      "currentHash": "80516fce61663deab2d66ff88bebd449b3a79db567b6d5f2a77b27f425e2a4b6",
-      "lastChangedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
+      "currentHash": "b081842aac08029647238a1fff4f329fcfed2d4c830cc4c1ef485dc355f7e70f",
+      "lastChangedAt": "2026-12-02T02:13:22Z",
       "latest": {
         "title": "新たな練馬区基本構想の策定に向けたアンケート",
         "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=210&type=1&column_id=438689&category_id=6411",
@@ -258,7 +258,7 @@
         "legacyHomepageLastModified": "Fri, 02 Dec 2022 12:33:44 GMT",
         "hashes": {
           "legacyHomepage": "aea9231cc4d3fc107e8b2663e4c7694aac5cd18b6c04042dfea1dae5778ed1ae",
-          "cms": "f1ef4af11c6d62f55209cce30a9e203122ce01dde67c5c764f65362923ec8a9c",
+          "cms": "321d8d22f729002295011980838ed11fff6241ead0b260617f7be07234deabc9",
           "rss": "738d43bd8e5291b1d04dbd518261dc1b3247f9d1b727fe195a402fc9955e36b8"
         }
       },
@@ -269,7 +269,7 @@
       "id": 11,
       "name": "練馬区立練馬東中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=211",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "ca7666bd271b7a2a5b3eb7d03e0c1ea759197ce19ea8a95748094d76be256527",
       "lastChangedAt": "2026-10-17T10:38:11Z",
       "latest": {
@@ -295,7 +295,7 @@
       "id": 12,
       "name": "練馬区立貫井中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=212",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "f300c9b41ba255ea5f6492a00f42d733352ccc3f1534664d0c281543bc70f54c",
       "lastChangedAt": "2026-11-25T08:25:13Z",
       "latest": {
@@ -321,7 +321,7 @@
       "id": 13,
       "name": "練馬区立田柄中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=213",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "e805e5d9868fcf9ef1f636c9792ecca1cb09cc96997aa15b478452bd0b6fd542",
       "lastChangedAt": "2026-11-30T13:29:20Z",
       "latest": {
@@ -347,13 +347,13 @@
       "id": 14,
       "name": "練馬区立豊渓中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=214",
-      "checkedAt": "2026-12-01T05:45:13Z",
-      "currentHash": "7341b3d775d923712be7f179aace89f6687226adeb2f1162563f408a332db114",
-      "lastChangedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
+      "currentHash": "59bf66d1d6c3c2b9d95312791bc43aab5bfbc910ab4f4ee75d81c76d52558213",
+      "lastChangedAt": "2026-12-02T02:13:22Z",
       "latest": {
-        "title": "12月1日　今日の豊渓中",
-        "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=214&type=1&column_id=438816&category_id=6502",
-        "publishedAt": "Tue, 01 Dec 2026 13:57:37 +0900"
+        "title": "12月2日　今日の豊渓中",
+        "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=214&type=1&column_id=438897&category_id=6502",
+        "publishedAt": "Wed, 02 Dec 2026 10:24:38 +0900"
       },
       "sources": {
         "legacyHomepage": "https://www.nerima-tky.ed.jp/hokei-j/",
@@ -362,8 +362,8 @@
         "legacyHomepageLastModified": null,
         "hashes": {
           "legacyHomepage": "bfbab9dd75b6cbfef7580eaef179cc8f67d20f96c9889cb3f2f9939a6096f66f",
-          "cms": "20c00fd3829c69835acfefc3aba765a93c1925ecccc016960d5d8432ea600216",
-          "rss": "e20212c1cd3715785abfbaec0dc731be558965368d460e4ac404d6ca4bbf12cc"
+          "cms": "c400f4df7bf2008737284cd4a5c2def5296bab311d2510f3aed887f9018455a8",
+          "rss": "65fe631097948f10443e44955c8d7a3cd94f4b2a17633d376442ea33ec51d196"
         }
       },
       "warning": "旧公開URLは利用できないためCMSを直接監視: https://www.nerima-tky.ed.jp/hokei-j/: HTTP Error 404: Not Found",
@@ -373,7 +373,7 @@
       "id": 15,
       "name": "練馬区立光が丘第一中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=215",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "1c2d4826d3ac1aa7d422542a9f546943188e32dcc5aebb5778821ae9126a4447",
       "lastChangedAt": "2026-12-01T05:45:13Z",
       "latest": {
@@ -399,7 +399,7 @@
       "id": 16,
       "name": "練馬区立光が丘第二中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=216",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "97e0f652451cc9e1b4651088929a9599d267752b6ca984d096edae0f4a0b4fd6",
       "lastChangedAt": "2026-12-01T05:45:13Z",
       "latest": {
@@ -425,9 +425,9 @@
       "id": 17,
       "name": "練馬区立光が丘第三中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=217",
-      "checkedAt": "2026-12-01T05:45:13Z",
-      "currentHash": "6957ab04418cb052053a98883bc94e3f83360ced751d7c1129e34d81412dbe55",
-      "lastChangedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
+      "currentHash": "28943b397c075ee4fd8f9afa5aac469b13a49cdbb58c67b6f4983590102d53f9",
+      "lastChangedAt": "2026-12-02T02:13:22Z",
       "latest": {
         "title": "１２月１日　火曜日の給食",
         "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=217&type=1&column_id=438805&category_id=6573",
@@ -440,7 +440,7 @@
         "legacyHomepageLastModified": "Fri, 02 Dec 2022 12:33:44 GMT",
         "hashes": {
           "legacyHomepage": "7a4c74913f29a0dcb684cd8cff2e907c94aaec5bf2ec27009b9a1ac21645e25c",
-          "cms": "21fe411c7b452735e284d884d65edc5d3b723b03f4a99f2941bf00d06e4bb6dc",
+          "cms": "d1f46e2fc9575b1fdb831f205920cc5248bb923c38d419cb9e1cbd60e7945225",
           "rss": "fa0c76fb23cad122d483ed68c3d6c832e1fa44b174c8e6cd2cc5d12fa75c6285"
         }
       },
@@ -451,7 +451,7 @@
       "id": 18,
       "name": "練馬区立石神井中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=219",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "fc4d84cdd32e4bae2320fe13ed7f5a3f5af0b3ee1a9298a1332d0fdc77b671d8",
       "lastChangedAt": "2026-12-01T05:45:13Z",
       "latest": {
@@ -477,7 +477,7 @@
       "id": 19,
       "name": "練馬区立石神井東中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=220",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "cefc078c652fe339b704c3192ebb72cf8e802ecaee762d42cba6dc0345586e80",
       "lastChangedAt": "2026-12-01T05:45:13Z",
       "latest": {
@@ -503,7 +503,7 @@
       "id": 20,
       "name": "練馬区立石神井西中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=221",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "e14ccd10fae49582e86c929a57a01a3442e85a8451f0df30daa4ec9b80cb96e9",
       "lastChangedAt": "2026-12-01T05:45:13Z",
       "latest": {
@@ -529,7 +529,7 @@
       "id": 21,
       "name": "練馬区立石神井南中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=222",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "398749733956d15c2a5bf85d0eb8d127a542ec163d7e5159b55657907173a718",
       "lastChangedAt": "2026-11-27T12:08:49Z",
       "latest": {
@@ -555,7 +555,7 @@
       "id": 22,
       "name": "練馬区立上石神井中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=223",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "1566a44acfba8708382408a913784854ebe3caebf3762b400f1f92e436554676",
       "lastChangedAt": "2026-12-01T05:45:13Z",
       "latest": {
@@ -581,13 +581,13 @@
       "id": 23,
       "name": "練馬区立南が丘中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=224",
-      "checkedAt": "2026-12-01T05:45:13Z",
-      "currentHash": "4102853a29d05e90ef6c92e3e49f0a138878a9d9e184ec2cab4a63db7dede8ba",
-      "lastChangedAt": "2026-11-30T13:29:20Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
+      "currentHash": "aaf2381d758f373f8c9ec5d4faaa85b2ec1949168b53d994399b741cde8fce18",
+      "lastChangedAt": "2026-12-02T02:13:22Z",
       "latest": {
-        "title": "11月30日の給食",
-        "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=224&type=1&column_id=438669&category_id=6734",
-        "publishedAt": "Mon, 30 Nov 2026 16:03:32 +0900"
+        "title": "12月１日の給食",
+        "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=224&type=1&column_id=438831&category_id=6734",
+        "publishedAt": "Tue, 01 Dec 2026 16:06:56 +0900"
       },
       "sources": {
         "legacyHomepage": "https://www.nerima-tky.ed.jp/minamigaoka-j/",
@@ -596,8 +596,8 @@
         "legacyHomepageLastModified": "Fri, 02 Dec 2022 12:33:44 GMT",
         "hashes": {
           "legacyHomepage": "d047b7dab60f622c5f9fb7f7329c70e6cd457cff7d2b8dc98368d35f249d9afa",
-          "cms": "b079eea7726c527355e23ccaa70f591f82bca3e91ea71411431ccc3bc2b160eb",
-          "rss": "6a537eb75c24146b9f4415d0447902c0f867290cd94571ee21f37dc820c43ad2"
+          "cms": "b4e011e5e6c435031d0ebc11d4d7e0414c4fa047fa384d884b3b221b3b09a809",
+          "rss": "f4bcf8b73d0a0406767c5f81a1f46518cf7b2999113236e6b25504aed79e3fde"
         }
       },
       "warning": null,
@@ -607,7 +607,7 @@
       "id": 24,
       "name": "練馬区立谷原中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=225",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "daec94e0001a3b70bf8737e6f533cd10cbf874ae05730264ab354bdd1bdfa01d",
       "lastChangedAt": "2026-12-01T05:45:13Z",
       "latest": {
@@ -633,7 +633,7 @@
       "id": 25,
       "name": "練馬区立三原台中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=226",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "19f7395fde80f1fca23d82ba4a8747c5384929b6e304219c29e97d56f614c87b",
       "lastChangedAt": "2026-12-01T05:45:13Z",
       "latest": {
@@ -659,7 +659,7 @@
       "id": 26,
       "name": "練馬区立大泉中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=227",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "f19ba5bd87072f39470e8b8aadfe21092d58302db8538f0b1d8f3f8c5ccf36ae",
       "lastChangedAt": "2026-11-27T12:08:49Z",
       "latest": {
@@ -685,7 +685,7 @@
       "id": 27,
       "name": "練馬区立大泉第二中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=228",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "fb4d293f39bcae75c4aa306d79985d14385281ccc0237c67f9f5c2b0ee112551",
       "lastChangedAt": "2026-12-01T05:45:13Z",
       "latest": null,
@@ -707,9 +707,9 @@
       "id": 28,
       "name": "練馬区立大泉西中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=229",
-      "checkedAt": "2026-12-01T05:45:13Z",
-      "currentHash": "4c9dd18b1cd11fce9a4850055f1ab5f0900ee7101e1306930c6597a8a10dae65",
-      "lastChangedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
+      "currentHash": "dc11b13ffc0225fb1fe6d85b7de0cb35f8d8956f2b50b5d5eab70a7ad58d0cc2",
+      "lastChangedAt": "2026-12-02T02:13:22Z",
       "latest": {
         "title": "12月1日（火）　校内掲示物",
         "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=229&type=1&column_id=438764&category_id=6847",
@@ -722,7 +722,7 @@
         "legacyHomepageLastModified": null,
         "hashes": {
           "legacyHomepage": "bfbab9dd75b6cbfef7580eaef179cc8f67d20f96c9889cb3f2f9939a6096f66f",
-          "cms": "48bd3ecb1087b99f3176400570cd1edfdcb694358595376c1e0c08248b7546cb",
+          "cms": "a618ef060ed6919eb191a4a0fb1047b4220fad4320e0831e289ee7019beb07f9",
           "rss": "261e0b35bb4b1232fd7a8ee133d7e9978c5e3244377ad3bfff622e627aaf59e9"
         }
       },
@@ -733,7 +733,7 @@
       "id": 29,
       "name": "練馬区立大泉北中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=230",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "0c4a6770b5d63bce5b5f6438f45d7dfaea8de12c8d878e5ce6e21d5c78054bb7",
       "lastChangedAt": "2026-11-16T06:20:46Z",
       "latest": {
@@ -759,7 +759,7 @@
       "id": 30,
       "name": "練馬区立大泉学園中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=231",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "c9541d1409f297acac74fb585292ba1e1fe8787a7902c2609301705feb1597e4",
       "lastChangedAt": "2026-12-01T05:45:13Z",
       "latest": {
@@ -785,7 +785,7 @@
       "id": 31,
       "name": "練馬区立大泉学園桜中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=159",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "9769beb48edd06acbdc8de06f85ef45db2bf0eb00c4e427e8179487fd9c03e22",
       "lastChangedAt": "2026-12-01T05:45:13Z",
       "latest": {
@@ -811,7 +811,7 @@
       "id": 32,
       "name": "練馬区立関中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=233",
-      "checkedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
       "currentHash": "3e40cd0ea3a209ae8bd741df7899f1e84c99d06f860207e2641d6fcaf84aa088",
       "lastChangedAt": "2026-11-26T16:49:13Z",
       "latest": {
@@ -837,13 +837,13 @@
       "id": 33,
       "name": "練馬区立八坂中学校",
       "url": "https://cms.nerima-tky.ed.jp/swas/index.php?id=234",
-      "checkedAt": "2026-12-01T05:45:13Z",
-      "currentHash": "8ffbfcddd6f860012220cab101944516c8c253e39a12af3779d607f56a6839d6",
-      "lastChangedAt": "2026-12-01T05:45:13Z",
+      "checkedAt": "2026-12-02T02:13:22Z",
+      "currentHash": "68607a0ff21a505a58b7fa5d47f01ab7525d6e0cb7cd5b542b942ac2085a1860",
+      "lastChangedAt": "2026-12-02T02:13:22Z",
       "latest": {
-        "title": "１２月１日（火）",
-        "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=234&type=1&column_id=438779&category_id=6964",
-        "publishedAt": "Tue, 01 Dec 2026 12:32:01 +0900"
+        "title": "１２月１日体育",
+        "link": "https://cms.nerima-tky.ed.jp/weblog/index.php?id=234&type=1&column_id=438857&category_id=6962",
+        "publishedAt": "Tue, 01 Dec 2026 17:06:07 +0900"
       },
       "sources": {
         "legacyHomepage": "https://www.nerima-tky.ed.jp/yasaka-j/",
@@ -852,8 +852,8 @@
         "legacyHomepageLastModified": "Fri, 02 Dec 2022 12:33:44 GMT",
         "hashes": {
           "legacyHomepage": "f69bf76d907ef91fcf04988b692fba279db91dcbfa486db06c176cee7044ac87",
-          "cms": "47043f73455a9c80f3d3c8a9538fa9329997a26e36531c5c7c4f08d02a808b65",
-          "rss": "9a71ed3bbcdae92257fc754aaa5aca9abf8e4645e1daea2e2ec83f8dbf4a336c"
+          "cms": "b65f9e2a285d8f728928d1fad9d09fff977f59a4e5ed617de4b2142ae4fe3229",
+          "rss": "c45d70ecc20d7c39ed48460e08a98345cb50e50f962930b1683df9ec79c1dd94"
         }
       },
       "warning": null,
